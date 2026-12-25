@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "com.hardplus.mixin",
+  "compatibilityLevel": "${java}",
+  "mixins": [
+    "AnvilMenuMixin", "FoodDataMixin", "OreFeatureMixin", "VillagerRestockDelayMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
